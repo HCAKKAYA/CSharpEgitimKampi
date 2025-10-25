@@ -1,0 +1,7 @@
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\01_MainSubjects\bin\Debug\01_MainSubjects.exe.config
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\01_MainSubjects\bin\Debug\01_MainSubjects.exe
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\01_MainSubjects\bin\Debug\01_MainSubjects.pdb
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.csproj.AssemblyReference.cache
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.csproj.CoreCompileInputs.cache
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.exe
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.pdb
