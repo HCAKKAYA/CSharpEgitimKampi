@@ -15,6 +15,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05_LoopsWithStars", "05_Loo
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06_Arrays", "06_Arrays\06_Arrays.csproj", "{7EB9C313-1203-4092-A89C-E6CEC368D9C0}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "07_ForeachLoops", "07_ForeachLoops\07_ForeachLoops.csproj", "{F3754993-4418-456A-AE4C-C37E36D06A5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "08_Methods", "08_Methods\08_Methods.csproj", "{75BC399A-0785-4F7D-AF36-07EFE87003BD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +49,14 @@ Global
 		{7EB9C313-1203-4092-A89C-E6CEC368D9C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7EB9C313-1203-4092-A89C-E6CEC368D9C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7EB9C313-1203-4092-A89C-E6CEC368D9C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3754993-4418-456A-AE4C-C37E36D06A5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3754993-4418-456A-AE4C-C37E36D06A5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3754993-4418-456A-AE4C-C37E36D06A5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3754993-4418-456A-AE4C-C37E36D06A5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75BC399A-0785-4F7D-AF36-07EFE87003BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75BC399A-0785-4F7D-AF36-07EFE87003BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75BC399A-0785-4F7D-AF36-07EFE87003BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75BC399A-0785-4F7D-AF36-07EFE87003BD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
