@@ -1,0 +1,7 @@
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\09_DatabaseProject\bin\Debug\09_DatabaseProject.exe.config
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\09_DatabaseProject\bin\Debug\09_DatabaseProject.exe
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\09_DatabaseProject\bin\Debug\09_DatabaseProject.pdb
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\09_DatabaseProject\obj\Debug\09_DatabaseProject.csproj.AssemblyReference.cache
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\09_DatabaseProject\obj\Debug\09_DatabaseProject.csproj.CoreCompileInputs.cache
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\09_DatabaseProject\obj\Debug\09_DatabaseProject.exe
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\09_DatabaseProject\obj\Debug\09_DatabaseProject.pdb

@@ -1,0 +1,7 @@
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\10_DatabaseCrud\bin\Debug\10_DatabaseCrud.exe.config
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\10_DatabaseCrud\bin\Debug\10_DatabaseCrud.exe
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\10_DatabaseCrud\bin\Debug\10_DatabaseCrud.pdb
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\10_DatabaseCrud\obj\Debug\10_DatabaseCrud.csproj.AssemblyReference.cache
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\10_DatabaseCrud\obj\Debug\10_DatabaseCrud.csproj.CoreCompileInputs.cache
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\10_DatabaseCrud\obj\Debug\10_DatabaseCrud.exe
+C:\Users\Data Bilgisayar\Documents\C#_egitim_kampi\CSharpEgitimKampi\10_DatabaseCrud\obj\Debug\10_DatabaseCrud.pdb
